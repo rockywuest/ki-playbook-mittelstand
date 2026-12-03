@@ -9,7 +9,7 @@ Für Unternehmen in Deutschland mit Betriebsrat gilt: **Fast jede KI-Anwendung, 
 | **§ 87 Abs. 1 Nr. 6 BetrVG** | Mitbestimmung bei technischen Einrichtungen, die zur Überwachung von Verhalten oder Leistung **geeignet** sind | Zählt nicht die Absicht, sondern die Möglichkeit. Fast jedes System mit Nutzerprotokollen fällt darunter. Ohne Betriebsvereinbarung oder Einigung kein Start. |
 | **§ 90 Abs. 1 Nr. 3 BetrVG** | Rechtzeitige Unterrichtung über Arbeitsverfahren und Arbeitsabläufe, **einschließlich des Einsatzes von KI** | Information vor der Planungsentscheidung, nicht danach. |
 | **§ 95 Abs. 2a BetrVG** | Auswahlrichtlinien (Einstellung, Versetzung, Kündigung) gelten auch, wenn KI bei ihrer Aufstellung eingesetzt wird | Relevant für Bewerbervorauswahl und ähnliche Systeme. |
-| **§ 80 Abs. 3 BetrVG** | Betriebsrat kann einen Sachverständigen hinzuziehen; bei KI gilt dies als erforderlich | Kosten und Zeit für einen Sachverständigen einplanen, statt darüber zu streiten. |
+| **§ 80 Abs. 3 BetrVG** | Muss der Betriebsrat zur Durchführung seiner Aufgaben die Einführung oder Anwendung von Künstlicher Intelligenz beurteilen, gilt insoweit die Hinzuziehung eines Sachverständigen als erforderlich. Sie erfolgt nach näherer Vereinbarung mit dem Arbeitgeber. | Kosten und Zeit für einen Sachverständigen einplanen. Über Person, Auftrag und Kosten ist eine Vereinbarung mit dem Arbeitgeber nötig, statt nur über die Erforderlichkeit zu streiten. |
 
 ## So gelingt die Zusammenarbeit
 
@@ -33,7 +33,7 @@ Für Unternehmen in Deutschland mit Betriebsrat gilt: **Fast jede KI-Anwendung, 
 
 | Thema | Kurzfassung |
 |---|---|
-| **Rechtsgrundlage** | Für Beschäftigtendaten Art. 6 DSGVO in Verbindung mit Art. 88 DSGVO (Betriebsvereinbarung kann Rechtsgrundlage sein). Nach EuGH, 30.03.2023, C-34/21 ist unklar, wie weit § 26 Abs. 1 S. 1 BDSG allein trägt; die Rechtsgrundlage nicht ausschließlich darauf stützen. |
+| **Rechtsgrundlage** | Für Beschäftigtendaten Art. 6 DSGVO in Verbindung mit Art. 88 DSGVO (Betriebsvereinbarung kann Rechtsgrundlage sein). Nach EuGH, 30.03.2023, C-34/21 (*Hauptpersonalrat der Lehrerinnen und Lehrer*) müssen nationale Vorschriften zum Beschäftigtendatenschutz nach Art. 88 DSGVO spezifischere Regelungen enthalten als die DSGVO selbst; wie weit § 26 Abs. 1 S. 1 BDSG allein trägt, ist deshalb unsicher. Die Rechtsgrundlage nicht ausschließlich darauf stützen. |
 | **Datenschutz-Folgenabschätzung** (Art. 35) | Bei neuen Technologien mit hohem Risiko, insbesondere Bewertung von Personen: vor dem Start durchführen, Datenschutzbeauftragten einbinden. |
 | **Automatisierte Einzelentscheidung** (Art. 22) | Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung dürfen grundsätzlich nicht allein automatisiert getroffen werden. Praktisch: Ein Mensch entscheidet **tatsächlich**, nicht nur formal. |
 | **Auftragsverarbeitung** (Art. 28) | Vertrag mit jedem Dienstleister, der personenbezogene Daten verarbeitet. Prüfen: Ort der Verarbeitung, Unterauftragnehmer, **Training mit eigenen Daten ausgeschlossen**, Löschfristen. |
@@ -56,3 +56,10 @@ Für Unternehmen in Deutschland mit Betriebsrat gilt: **Fast jede KI-Anwendung, 
 - [ ] Rechtsgrundlage und Zweck dokumentiert
 - [ ] Datenschutzhinweise angepasst
 - [ ] Beschäftigte über den Pilot informiert, Ansprechperson benannt
+
+## Quellen
+
+- [Betriebsverfassungsgesetz (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/betrvg/)
+- [§ 80 BetrVG](https://www.gesetze-im-internet.de/betrvg/__80.html)
+- [EuGH, 30.03.2023, C-34/21, *Hauptpersonalrat der Lehrerinnen und Lehrer* (Curia)](https://curia.europa.eu/juris/liste.jsf?num=C-34/21)
+- [dieselbe Entscheidung im Volltext (EUR-Lex)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0034)
